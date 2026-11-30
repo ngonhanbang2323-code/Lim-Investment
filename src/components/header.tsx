@@ -38,6 +38,7 @@ function useNav(lang: Locale, t: NavT): NavEntry[] {
         { href: p("/tools/sector-strength"), label: t.strength, hint: t.strengthHint },
       ],
     },
+    { href: p("/dividends"), label: t.dividends },
     { href: p("/insights"), label: t.insights },
     { href: p("/contact"), label: t.contact },
   ];

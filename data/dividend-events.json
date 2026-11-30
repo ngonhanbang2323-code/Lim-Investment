@@ -1,0 +1,36 @@
+{
+  "lookedUpAt": "2026-11-30T18:21:00+07:00",
+  "sources": {
+    "events": "https://finance.vietstock.vn/lich-su-kien.htm",
+    "verification": "https://cotuc.vn",
+    "prices": "https://sstock.vn"
+  },
+  "notes": [
+    "Event list from Vietstock (Cổ tức, thưởng và phát hành thêm), ex-dates from 2026-11-30.",
+    "Ex-date, record date, payment date, amount and ratio cross-checked against cotuc.vn/su-kien/<date> and cotuc.vn/co-phieu/<symbol>.",
+    "Prices from sstock.vn/phan-tich-nhanh-co-phieu/<symbol>; priceSession is the page's 'Dữ liệu phiên' line.",
+    "null = not published / not found on the sources (shown as 資料暫無)."
+  ],
+  "events": [
+    { "symbol": "PSL", "exchange": "UPCOM", "type": "cash", "exDate": "2026-11-30", "recordDate": "2026-12-01", "payDate": "2026-12-24", "cash": 500, "ratio": null, "issuePrice": null, "year": 2025, "batch": null, "verified": true, "price": 4400, "priceSession": "2026-11-30" },
+    { "symbol": "VLP", "exchange": "UPCOM", "type": "cash", "exDate": "2026-11-30", "recordDate": "2026-12-01", "payDate": "2026-12-25", "cash": 150, "ratio": null, "issuePrice": null, "year": 2025, "batch": null, "verified": true, "price": 1100, "priceSession": "2026-11-30" },
+    { "symbol": "BQP", "exchange": "UPCOM", "type": "stock", "exDate": "2026-11-30", "recordDate": "2026-12-01", "payDate": null, "cash": null, "ratio": "100:7", "issuePrice": null, "year": 2025, "batch": null, "verified": true, "price": 12200, "priceSession": "2026-11-27" },
+    { "symbol": "ULG", "exchange": "UPCOM", "type": "cash", "exDate": "2026-12-01", "recordDate": "2026-12-02", "payDate": "2026-12-16", "cash": 500, "ratio": null, "issuePrice": null, "year": 2026, "batch": null, "verified": true, "price": 10500, "priceSession": "2026-11-30" },
+    { "symbol": "MPY", "exchange": "UPCOM", "type": "cash", "exDate": "2026-12-01", "recordDate": "2026-12-02", "payDate": "2026-12-25", "cash": 648, "ratio": null, "issuePrice": null, "year": 2025, "batch": null, "verified": true, "price": 8800, "priceSession": "2026-11-30" },
+    { "symbol": "GND", "exchange": "UPCOM", "type": "cash", "exDate": "2026-12-02", "recordDate": "2026-12-03", "payDate": "2026-12-17", "cash": 1000, "ratio": null, "issuePrice": null, "year": 2026, "batch": 1, "verified": true, "price": 23400, "priceSession": "2026-11-30" },
+    { "symbol": "SPM", "exchange": "HOSE", "type": "cash", "exDate": "2026-12-02", "recordDate": "2026-12-03", "payDate": "2026-12-16", "cash": 500, "ratio": null, "issuePrice": null, "year": 2025, "batch": null, "verified": true, "price": 8450, "priceSession": "2026-11-27" },
+    { "symbol": "IDP", "exchange": "UPCOM", "type": "cash", "exDate": "2026-12-03", "recordDate": "2026-12-04", "payDate": "2026-12-23", "cash": 3200, "ratio": null, "issuePrice": null, "year": 2026, "batch": 2, "verified": true, "price": 260000, "priceSession": "2026-11-27" },
+    { "symbol": "HMS", "exchange": "UPCOM", "type": "cash", "exDate": "2026-12-03", "recordDate": "2026-12-04", "payDate": "2026-12-24", "cash": 1200, "ratio": null, "issuePrice": null, "year": 2025, "batch": null, "verified": true, "price": 27000, "priceSession": "2026-11-30" },
+    { "symbol": "SJS", "exchange": "HOSE", "type": "stock", "exDate": "2026-12-04", "recordDate": "2026-12-07", "payDate": null, "cash": null, "ratio": "100:10", "issuePrice": null, "year": 2025, "batch": null, "verified": true, "price": 52000, "priceSession": "2026-11-30" },
+    { "symbol": "SJS", "exchange": "HOSE", "type": "rights", "exDate": "2026-12-04", "recordDate": "2026-12-07", "payDate": null, "cash": null, "ratio": "100:67.23", "issuePrice": 10000, "year": null, "batch": null, "verified": true, "price": 52000, "priceSession": "2026-11-30" },
+    { "symbol": "TV2", "exchange": "HOSE", "type": "cash", "exDate": "2026-12-07", "recordDate": "2026-12-08", "payDate": "2026-12-25", "cash": 1000, "ratio": null, "issuePrice": null, "year": 2025, "batch": null, "verified": true, "price": 26150, "priceSession": "2026-11-30" },
+    { "symbol": "GDT", "exchange": "HOSE", "type": "cash", "exDate": "2026-12-08", "recordDate": "2026-12-09", "payDate": "2026-12-29", "cash": 1000, "ratio": null, "issuePrice": null, "year": 2026, "batch": 1, "verified": true, "price": 16100, "priceSession": "2026-11-30" },
+    { "symbol": "VHC", "exchange": "HOSE", "type": "cash", "exDate": "2026-12-09", "recordDate": "2026-12-10", "payDate": "2026-12-22", "cash": 3000, "ratio": null, "issuePrice": null, "year": 2025, "batch": null, "verified": true, "price": 48100, "priceSession": "2026-11-27" },
+    { "symbol": "FOX", "exchange": "UPCOM", "type": "cash", "exDate": "2026-12-09", "recordDate": "2026-12-10", "payDate": "2026-12-29", "cash": 2000, "ratio": null, "issuePrice": null, "year": 2025, "batch": null, "verified": true, "price": 54900, "priceSession": "2026-11-30" },
+    { "symbol": "FOX", "exchange": "UPCOM", "type": "bonus", "exDate": "2026-12-09", "recordDate": "2026-12-10", "payDate": null, "cash": null, "ratio": "100:15", "issuePrice": null, "year": null, "batch": null, "verified": true, "price": 54900, "priceSession": "2026-11-30" },
+    { "symbol": "DRL", "exchange": "HOSE", "type": "cash", "exDate": "2026-12-09", "recordDate": "2026-12-10", "payDate": "2026-12-28", "cash": 1500, "ratio": null, "issuePrice": null, "year": 2026, "batch": 2, "verified": true, "price": 41850, "priceSession": "2026-11-27" },
+    { "symbol": "SJG", "exchange": "UPCOM", "type": "cash", "exDate": "2026-12-17", "recordDate": "2026-12-18", "payDate": "2027-04-09", "cash": 1000, "ratio": null, "issuePrice": null, "year": 2026, "batch": null, "verified": true, "price": 23200, "priceSession": "2026-11-27" },
+    { "symbol": "TDB", "exchange": "UPCOM", "type": "cash", "exDate": "2026-12-24", "recordDate": "2026-12-25", "payDate": "2027-01-15", "cash": 1500, "ratio": null, "issuePrice": null, "year": 2026, "batch": 2, "verified": true, "price": 38700, "priceSession": "2026-11-30" },
+    { "symbol": "SAB", "exchange": "HOSE", "type": "cash", "exDate": "2026-12-28", "recordDate": null, "payDate": null, "cash": 3000, "ratio": null, "issuePrice": null, "year": 2026, "batch": null, "verified": false, "price": 44900, "priceSession": "2026-11-30" }
+  ]
+}

@@ -23,6 +23,7 @@ export function Footer({ lang, t }: { lang: Locale; t: Dictionary }) {
         [p("/tools/fundamental"), t.nav.fundamental],
         [p("/tools/technical"), t.nav.technical],
         [p("/tools/sector-strength"), t.nav.strength],
+        [p("/dividends"), t.nav.dividends],
         [p("/insights"), t.nav.insights],
       ],
     },
