@@ -19,6 +19,7 @@ export function Footer({ lang, t }: { lang: Locale; t: Dictionary }) {
       title: t.footer.resources,
       links: [
         [p("/market"), t.nav.market],
+        [p("/industries"), t.nav.industries],
         [p("/tools/screener"), t.nav.screener],
         [p("/tools/fundamental"), t.nav.fundamental],
         [p("/tools/technical"), t.nav.technical],

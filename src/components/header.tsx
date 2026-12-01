@@ -28,6 +28,7 @@ function useNav(lang: Locale, t: NavT): NavEntry[] {
       ],
     },
     { href: p("/market"), label: t.market },
+    { href: p("/industries"), label: t.industries },
     {
       id: "tools",
       label: t.tools,
