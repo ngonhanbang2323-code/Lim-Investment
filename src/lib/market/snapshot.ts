@@ -88,7 +88,7 @@ export function applyTechnicals(symbol: string, price: number, volume: number, t
 export function applyIndex(idx: IndexSnapshot): IndexSnapshot {
   const row = data.indices[idx.code];
   if (!row) return idx;
-  const [prior, current, volume, , advancers, decliners, unchanged] = row;
+  const [prior, current, volume, turnover, advancers, decliners, unchanged] = row;
   const n = idx.history.length;
   const factor = prior / idx.history[n - 2].value;
   const history = idx.history.map((h, i) => ({
@@ -101,6 +101,7 @@ export function applyIndex(idx: IndexSnapshot): IndexSnapshot {
     change: current - prior,
     changePct: ((current - prior) / prior) * 100,
     volume,
+    turnover,
     advancers,
     decliners,
     unchanged,

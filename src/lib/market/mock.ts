@@ -209,7 +209,7 @@ function buildIndex(code: IndexSnapshot["code"], members: string[], bars: Map<st
   const last = history[history.length - 1].value;
   const prev = history[history.length - 2].value;
 
-  let advancers = 0, decliners = 0, unchanged = 0, volume = 0;
+  let advancers = 0, decliners = 0, unchanged = 0, volume = 0, turnover = 0;
   for (const sym of members) {
     const b = bars.get(sym)!;
     const [y, t] = [b[b.length - 2], b[b.length - 1]];
@@ -217,8 +217,9 @@ function buildIndex(code: IndexSnapshot["code"], members: string[], bars: Map<st
     else if (t.close < y.close) decliners++;
     else unchanged++;
     volume += t.volume;
+    turnover += t.volume * t.close;
   }
-  return { code, value: last, change: last - prev, changePct: ((last - prev) / prev) * 100, volume, advancers, decliners, unchanged, history };
+  return { code, value: last, change: last - prev, changePct: ((last - prev) / prev) * 100, volume, turnover, advancers, decliners, unchanged, history };
 }
 
 export function getSnapshot(): Snapshot {

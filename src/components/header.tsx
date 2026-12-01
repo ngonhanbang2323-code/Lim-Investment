@@ -89,13 +89,13 @@ export function Header({ lang, t, cta, user }: Props) {
 
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-paper">
-      <div ref={barRef} className="mx-auto flex h-[72px] max-w-7xl items-center gap-6 px-4 sm:px-6 lg:px-8">
+      <div ref={barRef} className="mx-auto flex h-[72px] max-w-7xl items-center gap-4 px-4 sm:px-6 lg:px-8">
         <Link href={`/${lang}`} className="text-forest" aria-label="Lim Investment">
           <Logo />
         </Link>
 
         <nav aria-label="Main" className="hidden flex-1 justify-center xl:flex">
-          <ul className="flex items-center gap-1">
+          <ul className="flex items-center gap-0.5">
             {nav.map((entry) =>
               isGroup(entry) ? (
                 <li key={entry.id} className="relative">
@@ -104,7 +104,7 @@ export function Header({ lang, t, cta, user }: Props) {
                     aria-expanded={open === entry.id}
                     aria-controls={`menu-${entry.id}`}
                     onClick={() => setOpen(open === entry.id ? null : entry.id)}
-                    className={`flex min-h-11 cursor-pointer items-center gap-1 whitespace-nowrap rounded-md px-3 text-[0.95rem] font-medium transition-colors hover:bg-forest-soft ${
+                    className={`flex min-h-11 cursor-pointer items-center gap-1 whitespace-nowrap rounded-md px-2.5 text-[0.95rem] font-medium transition-colors hover:bg-forest-soft ${
                       entry.items.some((i) => isActive(i.href)) ? "text-forest" : "text-ink"
                     }`}
                   >
@@ -136,7 +136,7 @@ export function Header({ lang, t, cta, user }: Props) {
                   <Link
                     href={entry.href}
                     aria-current={isActive(entry.href) ? "page" : undefined}
-                    className="flex min-h-11 items-center whitespace-nowrap rounded-md px-3 text-[0.95rem] font-medium text-ink transition-colors hover:bg-forest-soft aria-[current=page]:text-forest aria-[current=page]:underline aria-[current=page]:decoration-lim-light aria-[current=page]:decoration-2 aria-[current=page]:underline-offset-[10px]"
+                    className="flex min-h-11 items-center whitespace-nowrap rounded-md px-2.5 text-[0.95rem] font-medium text-ink transition-colors hover:bg-forest-soft aria-[current=page]:text-forest aria-[current=page]:underline aria-[current=page]:decoration-lim-light aria-[current=page]:decoration-2 aria-[current=page]:underline-offset-[10px]"
                   >
                     {entry.label}
                   </Link>
@@ -178,14 +178,14 @@ export function Header({ lang, t, cta, user }: Props) {
           </div>
           <Link
             href={user ? accountHref : `/${lang}/login`}
-            className="flex min-h-11 items-center gap-1.5 rounded-md px-2.5 text-sm font-medium text-ink hover:bg-forest-soft"
+            className="flex min-h-11 items-center gap-1.5 whitespace-nowrap rounded-md px-2.5 text-sm font-medium text-ink hover:bg-forest-soft"
           >
             <UserIcon size={18} />
             {user ? (user.role === "ADMIN" ? t.admin : t.account) : t.login}
           </Link>
           <Link
             href={`/${lang}/contact`}
-            className="ml-1 inline-flex min-h-11 items-center whitespace-nowrap rounded-md bg-forest px-4 text-sm font-semibold text-on-forest transition-colors hover:bg-forest-hover"
+            className="ml-1 hidden min-h-11 items-center whitespace-nowrap rounded-md bg-forest px-4 2xl:inline-flex text-sm font-semibold text-on-forest transition-colors hover:bg-forest-hover"
           >
             {cta}
           </Link>

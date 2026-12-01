@@ -126,6 +126,7 @@ export type IndexSnapshot = {
   change: number;
   changePct: number;
   volume: number;
+  turnover: number; // matched value, VND
   advancers: number;
   decliners: number;
   unchanged: number;
